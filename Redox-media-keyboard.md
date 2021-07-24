@@ -14,6 +14,7 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 | Micro USB breakout board                   | 02       | [Micro USB Breadboard](https://robu.in/product/mcu-micro-usb-breadboard-5v-power-supply-module/) |
 | USB cables to sacrifice                    | 02       | [Ptron branded cables](https://www.amazon.in/gp/product/B08Y5Q1W3Y/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)                                                    |
 | keycaps set of choice                      | 01       | [Amazon PBT keycaps](https://www.amazon.in/gp/product/B09164467X/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1) |
+| Push button switches                       | 02       | [generic switches](https://www.amazon.in/switch-11x11x4-3MM-Tactile-Button-Self-Reset/dp/B07MDH66DN/ref=sr_1_2?dchild=1&keywords=push+switch+button&qid=1627126984&sr=8-2)                                                             |
 | 2M of lan cable                            |          |                                                              |
 
  
@@ -48,3 +49,9 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
   The simplest trick to ensure the correct wires are solders to the respective points on the breakout is by using the multimeter to perform a simple continuity test by touching the exposed cable wire with one positive probe and the ground probing touching the links at the base of the USB connector on the break out board. It is very important to ensure this is current else this will lead to `overcurrent condition` errors will connecting the micro to your pc and could potentially damage the micros. 
 
 **Note:** The Ptron branded cable has the ground and VCC wire color reversed in comparison to the reference image. This took me a while to figure and I almost damaged one of my micros. Hence the wiring color codes should not be blindly trusted. 
+
+* Solder the push button switch between `GND` and `RST` pins of the micros. This will help when modifying and reload the firmware on the micros. 
+
+* This keyboard uses the serial connection which needs three wires which means it can connect over normal TRS jacks. Though we are using 4 pole TRRS connector, the wiring should not be difficult. I referred to one of the nice build logs of a [dactyl manuform](https://nickgreen.info/dactyl-manuform-build-log/) to have the TRS configuration in place. It is very necessary to ensure two things while wiring the jacks:
+    * Ensure the solder properly holds up on the jack's end, since the pins are quite small, there is a good chance of a cold joint situation.
+    * Once the wiring is done, use the multimeter to check between ground and the VCC as well as GND and Serial pins with the TRS cable attached to the port. With the keyboard connect to a laptop it should roughly give a reading of 4.7v to 4.8v for both conditions. This step is very necessary to avoid headaches related to both half unable to talk to each other.
