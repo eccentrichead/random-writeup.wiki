@@ -9,6 +9,7 @@ Welcome to the lazy-writeups wiki! This is basically a placeholder for useful th
 ### Projects
 
 * Split keyboards
+    * [Redox media keyboard](https://github.com/eccentrichead/random-writeup/wiki/Redox-media-keyboard)
 
 
 
