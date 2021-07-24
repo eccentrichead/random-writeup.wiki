@@ -1,6 +1,6 @@
-#### Redox media keyboard
+#### Where it began
 
-After owning and using Mechanical keyboards of standard row staggered layouts, I wanted to experience the columnar split keyboards. Since I have a 3d printer (anycubic i3 mega) which has been my trusty workhorse for past few years, I decided to go DIY keyboard which could make use of 3d printed parts. With this objective in mind I came across [redox media keyboard](https://github.com/shiftux/redox-media-keyboard) which is a slightly modified version of already popular [redox keyboard](https://hackaday.io/project/160610-redox-keyboard) with addition of rotary encoders and few more button for media control. 
+After owning and using Mechanical keyboards of standard row staggered layouts, I wanted to experience the columnar split keyboards. Since I have a 3d printer (anycubic i3 mega) which has been my trusty workhorse for past few years, I decided to go DIY keyboard that could make use of 3d printed parts. With this objective in mind I came across [redox media keyboard](https://github.com/shiftux/redox-media-keyboard) which is a slightly modified version of the already popular [redox keyboard](https://hackaday.io/project/160610-redox-keyboard) with addition of rotary encoders and a few more button for media control. 
 
 #### Bill of material 
 
