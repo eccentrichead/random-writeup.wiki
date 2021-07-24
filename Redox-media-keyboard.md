@@ -12,7 +12,7 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 | TRRS audio jack                            | 02       | [Audio Jack – 3.5mm TRRS](https://robu.in/product/smartelex-audio-jack-3-5mm-trrs-sd/) |
 | Arduino Pro micro 5v                       | 02       | [arduino pro micro](https://robu.in/product/pro-micro-5v-16m-mini-leonardo-micro-controller-development-board-for-arduino/) |
 | Micro USB breakout board                   | 02       | [Micro USB Breadboard](https://robu.in/product/mcu-micro-usb-breadboard-5v-power-supply-module/) |
-| USB cables to sacrifice                    | 02       | --------                                                     |
+| USB cables to sacrifice                    | 02       | [Ptron branded cables](https://www.amazon.in/gp/product/B08Y5Q1W3Y/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)                                                    |
 | keycaps set of choice                      | 01       | [Amazon PBT keycaps](https://www.amazon.in/gp/product/B09164467X/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1) |
 | 2M of lan cable                            |          |                                                              |
 
@@ -41,4 +41,7 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 
   Since pro micro will have no more free pins left the buttons on the encoders cannot be used at this point. The left encoder controls the 
   volume whereas the right one is configured to control page scrolls. 
+* Once the wiring is ready prepare the micro USB breakout board, cut the micro USB type cable to the required length and expose the core wires which can be further prepared to be solder to the breakout board. Ensure, each of the core wires is correctly connected to the right solder point on the breakout board. Reference to the internal wiring make of micro USB cable is as below:
+
+   ![micro usb internal wiring](https://2.bp.blogspot.com/-iPQqbqwDbp8/VsGU9aRDCyI/AAAAAAAAANY/A6ncMpe2vTg/s640/001.jpg)
 
