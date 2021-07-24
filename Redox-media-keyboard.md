@@ -20,4 +20,6 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 
 #### Build procedure 
 
-* 3d printed parts
+* **3d printed parts:** There are few choices here to go with, if you have few spare press switches then could simply proceed to print the top and bottom half stl from the [shiftux](https://github.com/shiftux/redox-media-keyboard/tree/master/scad/stl) repo. In my case, I didn't have those switches I hence ended up modifying those STLs in the repo to incorporate a normal keyboard switch instead. The STLs I used had tolerance issues where the keycaps for those media switches end up rubbing each other slightly too much. Hence I have not added any links or details of it but will try to make it available after correction in the future. In case if you're a pro user of Openscad then you can make use of the scad files in the repo to make the modifications necessary.
+
+* **Wiring diagram**: This build uses the same wiring diagram that the original design uses. 
