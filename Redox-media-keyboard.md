@@ -11,7 +11,7 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 | rotary encoders / with M6 nuts             | 02       | [M274](https://robu.in/product/m274-360-degree-rotary-encoder-module-brick-sensor/) |
 | TRRS audio jack                            | 02       | [Audio Jack – 3.5mm TRRS](https://robu.in/product/smartelex-audio-jack-3-5mm-trrs-smd/) |
 | Arduino Pro micro 5v                       | 02       | [arduino pro micro](https://robu.in/product/pro-micro-5v-16m-mini-leonardo-micro-controller-development-board-for-arduino/) |
-| Micro USB breakout board                   | 02       | [Micro USB Breadboard](https://robu.in/product/mcu-micro-usb-breadboard-5v-power-supply-module/) |
+| Micro USB breakout board                   | 02       | [Micro USB breakout](https://robu.in/product/mcu-micro-usb-breadboard-5v-power-supply-module/) |
 | USB cables to sacrifice                    | 02       | [Ptron branded cables](https://www.amazon.in/gp/product/B08Y5Q1W3Y/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)                                                    |
 | keycaps set of choice                      | 01       | [Amazon PBT keycaps](https://www.amazon.in/gp/product/B09164467X/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1) |
 | Push button switches                       | 02       | [generic switches](https://www.amazon.in/switch-11x11x4-3MM-Tactile-Button-Self-Reset/dp/B07MDH66DN/ref=sr_1_2?dchild=1&keywords=push+switch+button&qid=1627126984&sr=8-2)                                                             |
