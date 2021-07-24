@@ -27,7 +27,7 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 
 * When wiring the top two media switches, the right half wiring in the original plan is correct, for the left half however it was not mentioned, the single switch on the left gets interfaced to column 6.  
 * The general approach I went with is using the legs of the diode itself to connect the rows and use the Lan cable wire cores for wiring the columns. They get interfaced to the pro micro using the lan cable core. Reference images:
-![diode wiring](https://drive.google.com/file/d/1oNyi4aMsn3p1gV7dw_YLczCqnVLtxAKv/view?usp=sharing)
+![diode wiring](https://github.com/eccentrichead/random-writeup/blob/main/diode-wiring.jpg)
 * The encoders on both sides wired as below:
 
   | Pro micro pins | encoder pins |
