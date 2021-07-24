@@ -27,7 +27,7 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 ![pro micro wiring](https://github.com/shiftux/redox-media-keyboard/blob/master/images/pro_micro_connections.jpg)
 
 * When wiring the top two media switches, the right half wiring in the original plan is correct, for the left half however it was not mentioned, the single switch on the left gets interfaced to column 6.  
-* The general approach I went with is using the legs of the diode itself to connect the rows and use the Lan cable wire cores for wiring the columns. They get interfaced to the pro micro using the lan cable core. Reference images:
+* The general approach I went with is using the legs of the diode itself to connect the rows and use the Lan cable wire cores for wiring the columns. They get interfaced to the pro micro using the LAN cable core. Reference images:
 ![diode wiring](https://github.com/eccentrichead/random-writeup/blob/main/diode-wiring.jpg)
 ![Full wiring reference](https://github.com/eccentrichead/random-writeup/blob/main/full-wiring-ref.jpg)
 * The encoders on both sides wired as below:
@@ -46,7 +46,7 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 
    ![micro usb internal wiring](https://2.bp.blogspot.com/-iPQqbqwDbp8/VsGU9aRDCyI/AAAAAAAAANY/A6ncMpe2vTg/s640/001.jpg)
 
-  The simplest trick to ensure the correct wires are solders to the respective points on the breakout is by using the multimeter to perform a simple continuity test by touching the exposed cable wire with one positive probe and the ground probing touching the links at the base of the USB connector on the break out board. It is very important to ensure this is current else this will lead to `overcurrent condition` errors will connecting the micro to your pc and could potentially damage the micros. 
+  The simplest trick to ensure the correct wires are solders to the respective points on the breakout is by using the multimeter to perform a simple continuity test by touching the exposed cable wire with one positive probe and the ground probing touching the links at the base of the USB connector on the breakout board. It is very important to ensure this is current else this will lead to `overcurrent condition` errors while connecting the micros to your pc and could potentially damage the them. 
 
 **Note:** The Ptron branded cable has the ground and VCC wire color reversed in comparison to the reference image. This took me a while to figure and I almost damaged one of my micros. Hence the wiring color codes should not be blindly trusted. 
 
@@ -54,4 +54,12 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 
 * This keyboard uses the serial connection which needs three wires which means it can connect over normal TRS jacks. Though we are using 4 pole TRRS connector, the wiring should not be difficult. I referred to one of the nice build logs of a [dactyl manuform](https://nickgreen.info/dactyl-manuform-build-log/) to have the TRS configuration in place. It is very necessary to ensure two things while wiring the jacks:
     * Ensure the solder properly holds up on the jack's end, since the pins are quite small, there is a good chance of a cold joint situation.
-    * Once the wiring is done, use the multimeter to check between ground and the VCC as well as GND and Serial pins with the TRS cable attached to the port. With the keyboard connect to a laptop it should roughly give a reading of 4.7v to 4.8v for both conditions. This step is very necessary to avoid headaches related to both half unable to talk to each other.
+    * Once the wiring is done, use the multimeter to check between ground and the VCC as well as GND and Serial pins with the TRS cable attached to the port. With the keyboard connect to a laptop it should roughly give a reading of 4.7v to 4.8v for both conditions. This step is very necessary to avoid headaches related to both halves being unable to talk to each other.
+
+At this point, the physical wiring should be ready. Ensure to check all the solder joints made so as to see if the connections are working as intended.
+
+
+#### Firmware Flashing 
+
+* Use the steps provided in the [redox-media firmware](https://github.com/shiftux/qmk_firmware/tree/redox_media/keyboards/redox/media) fork to flash the firmware on each micros. The qmk configurator offers a good [testing portal](https://config.qmk.fm/#/test) to verify if the keys are responding properly post the fash operation.
+* 
