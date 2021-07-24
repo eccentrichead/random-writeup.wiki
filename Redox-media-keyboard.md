@@ -22,4 +22,22 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 
 * **3d printed parts:** There are few choices here to go with, if you have few spare press switches then could simply proceed to print the top and bottom half stl from the [shiftux](https://github.com/shiftux/redox-media-keyboard/tree/master/scad/stl) repo. In my case, I didn't have those switches I hence ended up modifying those STLs in the repo to incorporate a normal keyboard switch instead. The STLs I used had tolerance issues where the keycaps for those media switches end up rubbing each other slightly too much. Hence I have not added any links or details of it but will try to make it available after correction in the future. In case if you're a pro user of Openscad then you can make use of the scad files in the repo to make the modifications necessary.
 
-* **Wiring diagram**: This build uses the same wiring diagram that the original design uses. 
+* **Wiring diagram**: This build uses the same wiring between keyswitches and the pro micros that the original design uses. The connections on the pro micro look like below:
+![pro micro wiring](https://github.com/shiftux/redox-media-keyboard/blob/master/images/pro_micro_connections.jpg)
+
+* When wiring the top two media switches, the right half wiring in the original plan is correct, for the left half however it was not mentioned, the single switch on the left gets interfaced to column 6.  
+* The general approach I went with is using the legs of the diode itself to connect the rows and use the Lan cable wire cores for wiring the columns. They get interfaced to the pro micro using the lan cable core. Reference images:
+![diode wiring](https://drive.google.com/file/d/1oNyi4aMsn3p1gV7dw_YLczCqnVLtxAKv/view?usp=sharing)
+* The encoders on both sides wired as below:
+
+  | Pro micro pins | encoder pins |
+  | -------------- | ------------ |
+  | enc_padA       | CLK          |
+  | enc_padB       | DT           |
+  | Nil / None     | SW           |
+  | VCC            | VCC          |
+  | GND            | GND          |
+
+  Since pro micro will have no more free pins left the buttons on the encoders cannot be used at this point. The left encoder controls the 
+  volume whereas the right one is configured to control page scrolls. 
+
