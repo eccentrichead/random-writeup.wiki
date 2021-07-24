@@ -45,3 +45,6 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 
    ![micro usb internal wiring](https://2.bp.blogspot.com/-iPQqbqwDbp8/VsGU9aRDCyI/AAAAAAAAANY/A6ncMpe2vTg/s640/001.jpg)
 
+  The simplest trick to ensure the correct wires are solders to the respective points on the breakout is by using the multimeter to perform a simple continuity test by touching the exposed cable wire with one positive probe and the ground probing touching the links at the base of the USB connector on the break out board. It is very important to ensure this is current else this will lead to `overcurrent condition` errors will connecting the micro to your pc and could potentially damage the micros. 
+
+**Note:** The Ptron branded cable has the ground and VCC wire color reversed in comparison to the reference image. This took me a while to figure and I almost damaged one of my micros. Hence the wiring color codes should not be blindly trusted. 
