@@ -8,6 +8,7 @@ Welcome to the lazy-writeups wiki! This is basically a placeholder for useful th
 
 ### Projects
 
-* Mechanical Keyboards
+* Split keyboards
+
 
 
