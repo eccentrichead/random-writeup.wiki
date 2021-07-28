@@ -1,6 +1,6 @@
 ### About
 
-Welcome to the lazy-writeups wiki! This is basically a placeholder for useful things that I come across in different places like StackExchange, Reddit, and writing up for any project that I'm interested in or have done. 
+Welcome to the random-writeups wiki! This is basically a placeholder for useful things that I come across in different places like StackExchange, Reddit, and writing up for any project that I'm interested in or have done. 
 
 ### General
 
