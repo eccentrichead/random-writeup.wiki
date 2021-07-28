@@ -63,5 +63,5 @@ At this point, the physical wiring should be ready. Ensure to check all the sold
 
 * Use the steps provided in the [redox-media firmware](https://github.com/shiftux/qmk_firmware/tree/redox_media/keyboards/redox/media) fork to flash the firmware on each micros. The qmk configurator offers a good [testing portal](https://config.qmk.fm/#/test) to verify if the keys are responding properly post the fash operation.
 * The current mapping that I use for the keys looks like this:
-![keymaps](https://github.com/eccentrichead/random-writeup/blob/main/QMK-keymap.png)
+![keymaps](https://i.imgur.com/wY7yWfn.png)
 This feels more close the row staggered layout with right and left shifts and other keys placed almost in the same location.
