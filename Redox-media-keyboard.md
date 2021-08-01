@@ -58,6 +58,13 @@ After owning and using Mechanical keyboards of standard row staggered layouts, I
 
 At this point, the physical wiring should be ready. Ensure to check all the solder joints made so as to see if the connections are working as intended.
 
+#### Putting them together:
+The case is held together with M4x12 screws. Whereas the TRS port, the reset switch, and the USB breakout need to be hot glued in place. 
+At the end it will look something like this:
+![final wiring](https://i.imgur.com/xmSdNlK.jpg)
+
+* For accessing the reset switch it would be necessary to drill a small hole on the case where the reset button could be pressed with a pin or tweezer to setting up the flash option.
+* Since the USB break-out board will be the main point of contact where the cable will be plugged/unplugged frequently, in this build I have secured it better with two M4x8mm screws before hot gluing it.
 
 #### Firmware Flashing 
 
